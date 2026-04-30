@@ -1,0 +1,23 @@
+.gitattributes
+  c726b4ea427fdf97 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "0a08576fb8536934dca473855502e6f0e71040cd",
+  "prompts": {
+    "c726b4ea427fdf97": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ddfb4-2c86-7ab1-9eb0-782ef6fb515b",
+        "model": "gpt-5.2"
+      },
+      "human_author": "Borys",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 0,
+      "accepted_lines": 40,
+      "overriden_lines": 0
+    }
+  }
+}
