@@ -1,0 +1,38 @@
+services:
+  prompt-proxy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: prompt-proxy
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    environment:
+      Urls: "http://0.0.0.0:4000"
+      # Set PROMPT_OPTIMIZER_PROVIDER=GitHubModels and GITHUB_TOKEN to use GitHub Models
+      # Default: LocalRuntime (uses the local-llm llamafile container)
+      PromptOptimizer__Provider: ${PROMPT_OPTIMIZER_PROVIDER:-LocalRuntime}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      GitHubModels__Model: ${GITHUB_MODELS_MODEL:-openai/gpt-4o-mini}
+      LocalRuntime__BaseUrl: ${LOCAL_RUNTIME_BASE_URL:-http://local-llm:8080}
+      LocalRuntime__Model: ${LOCAL_RUNTIME_MODEL:-gemma-2-2b-it}
+      LocalRuntime__ApiKey: ${LOCAL_RUNTIME_API_KEY:-no-key}
+      Ollama__BaseUrl: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      Ollama__Model: ${OLLAMA_MODEL:-prompt-optimizer}
+
+  # Llamafile Server (Gemma-4 or any other model)
+  local-llm:
+    image: alpine:latest
+    container_name: local-llm
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      # Maps a local folder "models" into the container
+      - ./models:/models
+    command: >
+      /bin/sh -c "
+      chmod +x /models/gemma-2-2b-it.Q4_K_M.llamafile && 
+      /models/gemma-2-2b-it.Q4_K_M.llamafile --host 0.0.0.0 --port 8080
+      "
