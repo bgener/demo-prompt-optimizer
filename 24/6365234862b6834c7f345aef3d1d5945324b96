@@ -1,0 +1,177 @@
+.dockerignore
+  e50bfbfe11e3838d 1-5
+src/PromptProxy/Program.cs
+  29e170dece39893f 34,73,84
+  238a5681260e5568 4-5,7-8,10,32,36,38-42,46,50-51,53,65,69-70,72,79-82,85-106
+  79a19b6b00c7c057 6,9,14-29,35,37,43-45,47-49,52,54-64,66-68,71,74-75,83
+src/PromptProxy/Services/IPromptOptimizer.cs
+  29e170dece39893f 5
+src/PromptProxy/Services/PromptAnalyzer.cs
+  79a19b6b00c7c057 1-7,9-11,14,16-17,19-21,23-50
+  57ad8e707c218ea2 8,12-13,15,18,22
+src/PromptProxy/ProxyMiddleware.cs
+  29e170dece39893f 14-18,29-43,63-67,110-155,187-193,198,203,218-220,306-319,352-362
+  1d4ebae7d112fe2c 180,240-254,285,287
+  238a5681260e5568 13,23-24,48-50,52-57,68-109,159-170,181,194,202,213,266-284,286,288-292,331-342
+src/PromptProxy/Properties/launchSettings.json
+  e50bfbfe11e3838d 1-23
+docker-compose.yml
+  238a5681260e5568 11
+  29e170dece39893f 12-19
+tests/PromptProxy.Tests/TokenMetricsTests.cs
+  e50bfbfe11e3838d 1-89
+src/PromptProxy/Services/GitHubModelsPromptOptimizer.cs
+  79a19b6b00c7c057 7-16,20-77
+  29e170dece39893f 17
+modelfiles/prompt-optimizer
+  57ad8e707c218ea2 13
+  238a5681260e5568 1-3,14
+tests/PromptProxy.Tests/PromptProxy.Tests.csproj
+  e50bfbfe11e3838d 1-27
+scripts/Start-CopilotCli.ps1
+  e50bfbfe11e3838d 1-48
+src/PromptProxy/appsettings.Development.json
+  e50bfbfe11e3838d 1-9
+tests/PromptProxy.Tests/GitHubModelsPromptOptimizerTests.cs
+  e50bfbfe11e3838d 1-111
+tests/PromptProxy.Tests/PromptAnalyzerTests.cs
+  79a19b6b00c7c057 1-107,110-126,128-131,134-136
+  57ad8e707c218ea2 108-109,127,132-133
+src/PromptProxy/Services/DualOptimizer.cs
+  79a19b6b00c7c057 1-65
+.gitignore
+  e50bfbfe11e3838d 1-11
+tests/PromptProxy.Tests/DualOptimizerTests.cs
+  79a19b6b00c7c057 1-129
+demo-prompt-optimizer.sln
+  e50bfbfe11e3838d 1-56
+src/PromptProxy/appsettings.json
+  238a5681260e5568 9-11,13-54
+  79a19b6b00c7c057 12
+src/PromptProxy/Services/LocalRuntimePromptOptimizer.cs
+  79a19b6b00c7c057 7-15,19-60
+  29e170dece39893f 16
+scripts/Start-ClaudeCode.ps1
+  e50bfbfe11e3838d 1-35
+src/PromptProxy/Services/OllamaPromptOptimizer.cs
+  29e170dece39893f 19-20
+src/PromptProxy/Services/PassthroughOptimizer.cs
+  29e170dece39893f 5-6
+src/PromptProxy/Metrics/TokenMetrics.cs
+  79a19b6b00c7c057 1-75
+tests/PromptProxy.Tests/LocalRuntimePromptOptimizerTests.cs
+  e50bfbfe11e3838d 1-86
+src/PromptProxy/Services/ModelfileReader.cs
+  57ad8e707c218ea2 8-10
+  79a19b6b00c7c057 1-7,11-43
+tests/PromptProxy.Tests/ProxyIntegrationTests.cs
+  57ad8e707c218ea2 66-123
+  29e170dece39893f 1-48,341-438
+src/PromptProxy/Services/ChatCompletionsParser.cs
+  79a19b6b00c7c057 1-42
+.vscode/tasks.json
+  e50bfbfe11e3838d 1-41
+README.md
+  57ad8e707c218ea2 144,163-164
+  238a5681260e5568 114,156-162,165-254
+.vscode/launch.json
+  e50bfbfe11e3838d 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "246365234862b6834c7f345aef3d1d5945324b96",
+  "prompts": {
+    "1d4ebae7d112fe2c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019dde50-66e4-7ad3-9197-8d8073a2f62d",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Borys",
+      "messages": [],
+      "total_additions": 6,
+      "total_deletions": 68,
+      "accepted_lines": 6,
+      "overriden_lines": 0
+    },
+    "238a5681260e5568": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb25eac3-acfa-43f5-b2d9-47ce6e3a4eb3",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Borys",
+      "messages": [],
+      "total_additions": 226,
+      "total_deletions": 35,
+      "accepted_lines": 187,
+      "overriden_lines": 1
+    },
+    "29e170dece39893f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6f6e7a10-d2dc-4237-90b2-4ba7429f92a9",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Borys",
+      "messages": [],
+      "total_additions": 76,
+      "total_deletions": 18,
+      "accepted_lines": 224,
+      "overriden_lines": 0
+    },
+    "57ad8e707c218ea2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019dde97-683f-76f2-8a5e-2cf3c686e847",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Borys",
+      "messages": [],
+      "total_additions": 48,
+      "total_deletions": 8,
+      "accepted_lines": 57,
+      "overriden_lines": 0
+    },
+    "79a19b6b00c7c057": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "316a1488-3fd0-4c0c-a33c-30085cf81a84",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Borys",
+      "messages": [],
+      "total_additions": 460,
+      "total_deletions": 434,
+      "accepted_lines": 651,
+      "overriden_lines": 0
+    },
+    "c726b4ea427fdf97": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ddfb4-2c86-7ab1-9eb0-782ef6fb515b",
+        "model": "gpt-5.2"
+      },
+      "human_author": "Borys",
+      "messages": [],
+      "total_additions": 39,
+      "total_deletions": 22,
+      "accepted_lines": 39,
+      "overriden_lines": 0
+    },
+    "e50bfbfe11e3838d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019dddf4-cf69-7de0-a35e-84c63b7edcc6",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Borys",
+      "messages": [],
+      "total_additions": 703,
+      "total_deletions": 0,
+      "accepted_lines": 573,
+      "overriden_lines": 0
+    }
+  }
+}
